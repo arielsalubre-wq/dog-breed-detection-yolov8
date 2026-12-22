@@ -1,0 +1,23 @@
+{
+  "split": "val",
+  "weights": "C:\\Users\\Ariel Salubre\\Downloads\\Documents\\126 Final Project\\models\\best.pt",
+  "images": null,
+  "precision": 0.8675,
+  "recall": 0.8086,
+  "map50": 0.8992,
+  "map50_95": 0.7014,
+  "per_class_map50_95": {
+    "Beagle": 0.6432,
+    "bullDog": 0.7592,
+    "corgi": 0.7964,
+    "goldenRetriever": 0.5883,
+    "husky": 0.604,
+    "pomeranian": 0.8174
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.41,
+    "inference": 8.1,
+    "postprocess": 1.57
+  },
+  "fps": 123.5
+}

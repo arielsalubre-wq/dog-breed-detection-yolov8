@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# training / inference output
+runs/
+outputs/
+*.cache
+
+# dataset images (download from Roboflow - see README)
+dataset/train/
+dataset/valid/
+dataset/test/
+
+# local test photos
+my_test_images/
+
+# local helper files
+PUSH_TO_GITHUB.md

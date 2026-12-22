@@ -1,0 +1,22 @@
+# CSC 126 Final Project - Dog Breed Detection
+# Install with:  pip install -r requirements.txt
+
+# deep learning
+ultralytics>=8.3          # YOLOv8
+torch                     # installed automatically with ultralytics
+
+# dataset + evaluation
+opencv-python             # video / webcam frames
+numpy
+pandas
+matplotlib
+pillow
+pyyaml
+
+# app + reports
+streamlit                 # web app
+python-docx               # DOCX report
+markdown                  # HTML -> PDF report
+
+# notebook
+jupyterlab

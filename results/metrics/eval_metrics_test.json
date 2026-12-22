@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "weights": "models\\best.pt",
+  "images": null,
+  "precision": 0.8086,
+  "recall": 0.8417,
+  "map50": 0.88,
+  "map50_95": 0.7018,
+  "per_class_map50_95": {
+    "Beagle": 0.6173,
+    "bullDog": 0.7964,
+    "corgi": 0.7455,
+    "goldenRetriever": 0.5776,
+    "husky": 0.6946,
+    "pomeranian": 0.7793
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.37,
+    "inference": 10.36,
+    "postprocess": 1.11
+  },
+  "fps": 96.5
+}

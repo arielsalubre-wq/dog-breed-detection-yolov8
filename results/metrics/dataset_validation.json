@@ -1,0 +1,58 @@
+{
+  "data_yaml": "dataset\\data.yaml",
+  "classes": [
+    "Beagle",
+    "bullDog",
+    "corgi",
+    "goldenRetriever",
+    "husky",
+    "pomeranian"
+  ],
+  "splits": {
+    "train": {
+      "path": "C:\\Users\\Ariel Salubre\\Downloads\\Documents\\126 Final Project\\dataset\\train\\images",
+      "images": 880,
+      "labels": 880,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "corrupt_images": [],
+      "label_problems": {},
+      "boxes": 1224
+    },
+    "val": {
+      "path": "C:\\Users\\Ariel Salubre\\Downloads\\Documents\\126 Final Project\\dataset\\valid\\images",
+      "images": 251,
+      "labels": 251,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "corrupt_images": [],
+      "label_problems": {},
+      "boxes": 329
+    },
+    "test": {
+      "path": "C:\\Users\\Ariel Salubre\\Downloads\\Documents\\126 Final Project\\dataset\\test\\images",
+      "images": 126,
+      "labels": 126,
+      "missing_labels": [],
+      "orphan_labels": [],
+      "corrupt_images": [],
+      "label_problems": {},
+      "boxes": 165
+    }
+  },
+  "problems": [],
+  "duplicates": [],
+  "summary": {
+    "total_images": 1257,
+    "total_boxes": 1718,
+    "boxes_per_class": {
+      "Beagle": 445,
+      "bullDog": 250,
+      "corgi": 307,
+      "goldenRetriever": 270,
+      "husky": 246,
+      "pomeranian": 200
+    },
+    "ok": true
+  }
+}
